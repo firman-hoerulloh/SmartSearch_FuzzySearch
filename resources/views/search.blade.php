@@ -22,7 +22,7 @@
             <div class="col-lg-10">
                 <div class="text-center mb-4">
                     <h1 class="text-primary">
-                        <i class="fas fa-search me-2"></i>Smart Search Testing
+                        <i class="fas fa-search me-2"></i>Failure Search Testing
                     </h1>
                     <p class="text-muted">Cari failure berdasarkan kategori area, jenis mesin, dan jenis failure</p>
                 </div>
